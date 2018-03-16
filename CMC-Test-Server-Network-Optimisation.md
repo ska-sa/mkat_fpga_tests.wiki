@@ -39,12 +39,12 @@ net.ipv4.conf.all.force_igmp_version=2
 net.ipv4.conf.default.force_igmp_version=2
 
 # Increase the ARP cache table
-net.ipv4.neigh.default.gc_thresh3 = 4096
-net.ipv4.neigh.default.gc_thresh2 = 2048
-net.ipv4.neigh.default.gc_thresh1 = 1024
+net.ipv4.neigh.default.gc_thresh3=4096
+net.ipv4.neigh.default.gc_thresh2=2048
+net.ipv4.neigh.default.gc_thresh1=1024
 
 # Increase number of multicast groups permitted
-net.ipv4.igmp_max_memberships = 1024
+net.ipv4.igmp_max_memberships=1024
 ```
 
 
